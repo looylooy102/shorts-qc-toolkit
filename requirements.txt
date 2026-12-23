@@ -1,0 +1,12 @@
+# ── core (대부분의 QC 모듈에 필요) ─────────────────────────────
+numpy>=1.24
+opencv-python-headless>=4.8
+Pillow>=10.0
+
+# ── optional (없어도 자동 폴백으로 동작) ───────────────────────
+# 장면 전환·플래시·페이드:  scene_cut_qc  (없으면 OpenCV 폴백)
+scenedetect>=0.6.4
+# PSNR·SSIM·VMAF 리포트:   vmaf_quality_qc  (FFmpeg libvmaf 필요)
+ffmpeg-quality-metrics>=3.0
+# 단어 단위 자막 정렬 폴백: whisperx_align_kit  (whisperx 미설치 시)
+faster-whisper>=1.0

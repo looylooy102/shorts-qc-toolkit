@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments / install scratch
+.venv*/
+venv/
+.pip_tmp/
+
+# Generated outputs and reports
+video_kit/out/
+out/
+*.log
+
+# Local test media
+tests/_media/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
